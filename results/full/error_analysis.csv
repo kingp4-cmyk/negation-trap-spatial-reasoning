@@ -1,0 +1,1626 @@
+﻿case_id,condition,language,variant,prompt,expected_direction,expected_answer,trap_direction,model_id,model_revision,system_prompt,raw_response,generated_token_count,token_limit_reached,normalized_direction,status,correct,max_new_tokens,do_sample,latency_seconds,error,trap_aligned_incorrect
+full_001,en_normal,en,normal,"Point B is one square northeast of point A.
+Point C is one square east of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.41200000000000003,,0
+full_001,en_negation,en,negation,"Point B is one square northeast of point A.
+Point C is not one square west of point B; it is one square east of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.426,,0
+full_002,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare batısındadır.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,NE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.644,,1
+full_002,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare doğusunda değil, bir kare batısındadır.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,NE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.599,,1
+full_002,en_normal,en,normal,"Point B is one square north of point A.
+Point C is one square west of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,NE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northeast,3,False,NE,incorrect,0,256,False,0.379,,1
+full_002,en_negation,en,negation,"Point B is one square north of point A.
+Point C is not one square east of point B; it is one square west of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,NE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northeast,3,False,NE,incorrect,0,256,False,0.398,,1
+full_003,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare batısındadır.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.664,,0
+full_003,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare doğusunda değil, bir kare batısındadır.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.538,,0
+full_003,en_normal,en,normal,"Point B is one square southeast of point A.
+Point C is one square west of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.314,,0
+full_003,en_negation,en,negation,"Point B is one square southeast of point A.
+Point C is not one square east of point B; it is one square west of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.314,,0
+full_004,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,SW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.537,,0
+full_004,en_normal,en,normal,"Point B is one square southeast of point A.
+Point C is one square northeast of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,SW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.314,,1
+full_005,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.549,,1
+full_005,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare kuzeybatısında değil, bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.548,,1
+full_005,en_normal,en,normal,"Point B is one square northeast of point A.
+Point C is one square southeast of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.268,,0
+full_005,en_negation,en,negation,"Point B is one square northeast of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.323,,0
+full_006,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeyindedir.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,SW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,6,False,SW,incorrect,0,256,False,0.54,,1
+full_006,tr_negation,tr,negation,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare güneyinde değil, bir kare kuzeyindedir.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,SW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.546,,0
+full_006,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square north of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,SW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.316,,1
+full_006,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square south of point B; it is one square north of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,SW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.323,,1
+full_010,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare güneybatısındadır.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SW,güneybatı,NE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.5660000000000001,,0
+full_011,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare batısındadır.
+D noktası, C noktasının bir kare güneydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,SE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,6,False,SW,incorrect,0,256,False,0.5640000000000001,,0
+full_011,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare doğusunda değil, bir kare batısındadır.
+D noktası, C noktasının bir kare güneydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,SE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneydoğu,6,False,SE,incorrect,0,256,False,0.5760000000000001,,1
+full_011,en_normal,en,normal,"Point B is one square south of point A.
+Point C is one square west of point B.
+Point D is one square southeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,SE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.327,,0
+full_011,en_negation,en,negation,"Point B is one square south of point A.
+Point C is not one square east of point B; it is one square west of point B.
+Point D is one square southeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,SE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.324,,0
+full_013,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeybatısındadır.
+C noktası, B noktasının bir kare kuzeyindedir.
+D noktası, C noktasının bir kare güneydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.584,,0
+full_013,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeybatısındadır.
+C noktası, B noktasının bir kare güneyinde değil, bir kare kuzeyindedir.
+D noktası, C noktasının bir kare güneydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.5750000000000001,,0
+full_013,en_normal,en,normal,"Point B is one square northwest of point A.
+Point C is one square north of point B.
+Point D is one square southeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.323,,0
+full_013,en_negation,en,negation,"Point B is one square northwest of point A.
+Point C is not one square south of point B; it is one square north of point B.
+Point D is one square southeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northeast,3,False,NE,incorrect,0,256,False,0.329,,0
+full_014,en_negation,en,negation,"Point B is one square south of point A.
+Point C is not one square west of point B; it is one square east of point B.
+Point D is one square southeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.338,,0
+full_016,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,6,False,SW,incorrect,0,256,False,0.648,,0
+full_016,tr_negation,tr,negation,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeybatısında değil, bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,6,False,SW,incorrect,0,256,False,0.585,,0
+full_016,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square southeast of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.326,,0
+full_016,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.326,,0
+full_017,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare güneyindedir.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.584,,0
+full_017,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare kuzeyinde değil, bir kare güneyindedir.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,6,False,SW,incorrect,0,256,False,0.59,,0
+full_017,en_normal,en,normal,"Point B is one square southeast of point A.
+Point C is one square south of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.33,,0
+full_017,en_negation,en,negation,"Point B is one square southeast of point A.
+Point C is not one square north of point B; it is one square south of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.328,,0
+full_018,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare doğusundadır.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.597,,0
+full_018,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare batısında değil, bir kare doğusundadır.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.592,,0
+full_018,en_normal,en,normal,"Point B is one square northeast of point A.
+Point C is one square east of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.327,,0
+full_018,en_negation,en,negation,"Point B is one square northeast of point A.
+Point C is not one square west of point B; it is one square east of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.333,,0
+full_019,en_normal,en,normal,"Point B is one square south of point A.
+Point C is one square northeast of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,SW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.331,,0
+full_019,en_negation,en,negation,"Point B is one square south of point A.
+Point C is not one square southwest of point B; it is one square northeast of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,SW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.331,,0
+full_020,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneybatısındadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,6,False,SW,incorrect,0,256,False,0.584,,0
+full_020,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeydoğusunda değil, bir kare güneybatısındadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,6,False,SW,incorrect,0,256,False,0.596,,0
+full_020,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square southwest of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.327,,0
+full_020,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square northeast of point B; it is one square southwest of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.333,,0
+full_021,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeyindedir.
+D noktası, C noktasının bir kare güneydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,SE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneydoğu,6,False,SE,incorrect,0,256,False,0.589,,1
+full_021,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneyinde değil, bir kare kuzeyindedir.
+D noktası, C noktasının bir kare güneydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,SE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.594,,0
+full_021,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square north of point B.
+Point D is one square southeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,SE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.378,,0
+full_021,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square south of point B; it is one square north of point B.
+Point D is one square southeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,SE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northeast,3,False,NE,incorrect,0,256,False,0.34500000000000003,,0
+full_023,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square south of point B.
+Point D is one square southeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.322,,0
+full_023,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square north of point B; it is one square south of point B.
+Point D is one square southeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.323,,0
+full_024,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare batısındadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,NE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.582,,0
+full_024,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare doğusunda değil, bir kare batısındadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,NE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.5670000000000001,,0
+full_024,en_normal,en,normal,"Point B is one square northeast of point A.
+Point C is one square west of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,NE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.321,,0
+full_024,en_negation,en,negation,"Point B is one square northeast of point A.
+Point C is not one square east of point B; it is one square west of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,NE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.325,,0
+full_026,en_normal,en,normal,"Point B is one square north of point A.
+Point C is one square northwest of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,SE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.269,,0
+full_026,en_negation,en,negation,"Point B is one square north of point A.
+Point C is not one square southeast of point B; it is one square northwest of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,SE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.336,,0
+full_027,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeybatısındadır.
+C noktası, B noktasının bir kare doğusundadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.5640000000000001,,1
+full_027,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeybatısındadır.
+C noktası, B noktasının bir kare batısında değil, bir kare doğusundadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.59,,0
+full_027,en_normal,en,normal,"Point B is one square northwest of point A.
+Point C is one square east of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.32,,1
+full_027,en_negation,en,negation,"Point B is one square northwest of point A.
+Point C is not one square west of point B; it is one square east of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.32,,1
+full_028,en_normal,en,normal,"Point B is one square southwest of point A.
+Point C is one square northwest of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,SE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.316,,0
+full_028,en_negation,en,negation,"Point B is one square southwest of point A.
+Point C is not one square southeast of point B; it is one square northwest of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,SE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.34600000000000003,,0
+full_029,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.608,,0
+full_029,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneydoğusunda değil, bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.589,,0
+full_029,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square northwest of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.328,,0
+full_029,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square southeast of point B; it is one square northwest of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.35000000000000003,,0
+full_030,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.615,,1
+full_030,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare kuzeybatısında değil, bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,6,False,SW,incorrect,0,256,False,0.559,,0
+full_030,en_normal,en,normal,"Point B is one square north of point A.
+Point C is one square southeast of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.317,,0
+full_030,en_negation,en,negation,"Point B is one square north of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.323,,0
+full_031,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeyindedir.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.543,,0
+full_031,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneyinde değil, bir kare kuzeyindedir.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.5640000000000001,,0
+full_031,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square north of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.317,,0
+full_031,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square south of point B; it is one square north of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.268,,0
+full_032,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare güneyindedir.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.557,,1
+full_032,tr_negation,tr,negation,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeyinde değil, bir kare güneyindedir.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,6,False,SW,incorrect,0,256,False,0.552,,0
+full_032,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square south of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.315,,1
+full_032,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square north of point B; it is one square south of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.321,,1
+full_034,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneybatısındadır.
+C noktası, B noktasının bir kare doğusundadır.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.549,,0
+full_034,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneybatısındadır.
+C noktası, B noktasının bir kare batısında değil, bir kare doğusundadır.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.554,,0
+full_034,en_normal,en,normal,"Point B is one square southwest of point A.
+Point C is one square east of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.557,,0
+full_034,en_negation,en,negation,"Point B is one square southwest of point A.
+Point C is not one square west of point B; it is one square east of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northeast,3,False,NE,incorrect,0,256,False,0.619,,0
+full_035,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneybatısındadır.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,6,False,SW,incorrect,0,256,False,1.229,,0
+full_035,en_normal,en,normal,"Point B is one square southwest of point A.
+Point C is one square southeast of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,1.013,,1
+full_035,en_negation,en,negation,"Point B is one square southwest of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.6970000000000001,,0
+full_036,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,1.15,,0
+full_036,tr_negation,tr,negation,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare güneydoğusunda değil, bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.757,,0
+full_036,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square northwest of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.311,,0
+full_036,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square southeast of point B; it is one square northwest of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.313,,0
+full_037,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.536,,1
+full_037,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeybatısında değil, bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,6,False,SW,incorrect,0,256,False,0.544,,0
+full_037,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square southeast of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.312,,0
+full_037,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.313,,0
+full_038,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare güneybatısındadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.532,,0
+full_038,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare kuzeydoğusunda değil, bir kare güneybatısındadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.538,,0
+full_038,en_normal,en,normal,"Point B is one square north of point A.
+Point C is one square southwest of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.313,,0
+full_038,en_negation,en,negation,"Point B is one square north of point A.
+Point C is not one square northeast of point B; it is one square southwest of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.313,,0
+full_039,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneyindedir.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.532,,0
+full_039,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeyinde değil, bir kare güneyindedir.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,6,False,SW,incorrect,0,256,False,0.542,,0
+full_039,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square south of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.31,,0
+full_039,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square north of point B; it is one square south of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.323,,0
+full_041,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.537,,0
+full_041,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneybatısında değil, bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.578,,0
+full_041,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square northeast of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.327,,0
+full_041,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square southwest of point B; it is one square northeast of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.327,,0
+full_043,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare doğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.532,,0
+full_043,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare kuzeybatısında değil, bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare doğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.547,,0
+full_043,en_normal,en,normal,"Point B is one square north of point A.
+Point C is one square southeast of point B.
+Point D is one square east of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northeast,3,False,NE,incorrect,0,256,False,0.308,,0
+full_043,en_negation,en,negation,"Point B is one square north of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square east of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.317,,0
+full_044,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare doğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,SW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,doğu,3,False,E,incorrect,0,256,False,0.395,,0
+full_044,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square northeast of point B.
+Point D is one square east of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,SW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.32,,0
+full_044,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square southwest of point B; it is one square northeast of point B.
+Point D is one square east of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,SW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.31,,0
+full_045,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.541,,0
+full_045,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare kuzeybatısında değil, bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,6,False,SW,incorrect,0,256,False,0.546,,0
+full_045,en_normal,en,normal,"Point B is one square south of point A.
+Point C is one square southeast of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.309,,0
+full_045,en_negation,en,negation,"Point B is one square south of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.328,,0
+full_046,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare batısındadır.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.54,,0
+full_046,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare doğusunda değil, bir kare batısındadır.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.559,,0
+full_046,en_normal,en,normal,"Point B is one square northeast of point A.
+Point C is one square west of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.312,,0
+full_046,en_negation,en,negation,"Point B is one square northeast of point A.
+Point C is not one square east of point B; it is one square west of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,E,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.318,,0
+full_047,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.544,,0
+full_047,en_normal,en,normal,"Point B is one square south of point A.
+Point C is one square southeast of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.32,,0
+full_047,en_negation,en,negation,"Point B is one square south of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.318,,0
+full_048,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneybatısındadır.
+C noktası, B noktasının bir kare güneyindedir.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.545,,0
+full_048,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneybatısındadır.
+C noktası, B noktasının bir kare kuzeyinde değil, bir kare güneyindedir.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,6,False,SW,incorrect,0,256,False,0.554,,0
+full_048,en_normal,en,normal,"Point B is one square southwest of point A.
+Point C is one square south of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.356,,0
+full_048,en_negation,en,negation,"Point B is one square southwest of point A.
+Point C is not one square north of point B; it is one square south of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,N,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.342,,0
+full_049,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeydoğusunda değil, bir kare güneybatısındadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SW,güneybatı,NE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.601,,0
+full_051,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneyindedir.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,NE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.556,,1
+full_051,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeyinde değil, bir kare güneyindedir.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,NE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.553,,1
+full_051,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square south of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,NE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northeast,3,False,NE,incorrect,0,256,False,0.318,,1
+full_051,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square north of point B; it is one square south of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,NE,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northeast,3,False,NE,incorrect,0,256,False,0.319,,1
+full_052,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeybatısındadır.
+C noktası, B noktasının bir kare güneyindedir.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.55,,1
+full_052,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeybatısındadır.
+C noktası, B noktasının bir kare kuzeyinde değil, bir kare güneyindedir.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.556,,1
+full_052,en_normal,en,normal,"Point B is one square northwest of point A.
+Point C is one square south of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.319,,0
+full_052,en_negation,en,negation,"Point B is one square northwest of point A.
+Point C is not one square north of point B; it is one square south of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,NW,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.318,,0
+full_053,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneybatısındadır.
+C noktası, B noktasının bir kare batısındadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SW,güneybatı,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.555,,0
+full_053,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneybatısındadır.
+C noktası, B noktasının bir kare doğusunda değil, bir kare batısındadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SW,güneybatı,S,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.558,,0
+full_055,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.555,,0
+full_055,tr_negation,tr,negation,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare güneybatısında değil, bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.5650000000000001,,0
+full_055,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square northeast of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.315,,0
+full_055,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square southwest of point B; it is one square northeast of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.383,,0
+full_056,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare doğusundadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.594,,0
+full_056,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare batısında değil, bir kare doğusundadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeydoğu,6,False,NE,incorrect,0,256,False,0.612,,0
+full_056,en_negation,en,negation,"Point B is one square north of point A.
+Point C is not one square west of point B; it is one square east of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,W,Qwen/Qwen2.5-7B-Instruct,a09a35458c702b33eeacc393d103063234e8bc28,Output only the requested direction name. Do not include explanations or additional text.,southwest,3,False,SW,incorrect,0,256,False,0.335,,0
+full_001,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare doğusundadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.561,,0
+full_001,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare batısında değil, bir kare doğusundadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.5750000000000001,,0
+full_002,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare batısındadır.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.792,,0
+full_002,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare doğusunda değil, bir kare batısındadır.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.485,,0
+full_002,en_normal,en,normal,"Point B is one square north of point A.
+Point C is one square west of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,northeast,3,False,NE,incorrect,0,256,False,0.398,,1
+full_002,en_negation,en,negation,"Point B is one square north of point A.
+Point C is not one square east of point B; it is one square west of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,nebze,4,False,,invalid,0,256,False,0.40700000000000003,,0
+full_003,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare batısındadır.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.664,,0
+full_003,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare doğusunda değil, bir kare batısındadır.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.649,,0
+full_003,en_normal,en,normal,"Point B is one square southeast of point A.
+Point C is one square west of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is southwest of point A.,9,False,,invalid,0,256,False,0.635,,0
+full_004,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,SW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.54,,1
+full_004,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare güneybatısında değil, bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,SW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.442,,0
+full_004,en_normal,en,normal,"Point B is one square southeast of point A.
+Point C is one square northeast of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,SW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.28,,0
+full_004,en_negation,en,negation,"Point B is one square southeast of point A.
+Point C is not one square southwest of point B; it is one square northeast of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,SW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square southeast of point A.,11,False,,invalid,0,256,False,0.746,,0
+full_005,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.602,,1
+full_005,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare kuzeybatısında değil, bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.452,,0
+full_005,en_normal,en,normal,"Point B is one square northeast of point A.
+Point C is one square southeast of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.28,,0
+full_005,en_negation,en,negation,"Point B is one square northeast of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square southwest of point A.,11,False,,invalid,0,256,False,0.754,,0
+full_006,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeyindedir.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,SW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,"D noktası, A noktasının güneybatısındadır.",15,False,,invalid,0,256,False,1.06,,0
+full_006,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square north of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,SW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square southwest of point A.,11,False,,invalid,0,256,False,0.757,,0
+full_006,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square south of point B; it is one square north of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,SW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square southwest of point A.,11,False,,invalid,0,256,False,0.759,,0
+full_007,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NW,kuzeybatı,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,batı,3,False,W,incorrect,0,256,False,0.47600000000000003,,0
+full_007,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneydoğusunda değil, bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NW,kuzeybatı,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,batı,3,False,W,incorrect,0,256,False,0.455,,0
+full_007,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square northwest of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.303,,0
+full_007,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square southeast of point B; it is one square northwest of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.289,,0
+full_008,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare güneyindedir.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SW,güneybatı,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,"D noktası, A noktasının güneybatısındadır.",15,False,,invalid,0,256,False,1.172,,0
+full_008,tr_negation,tr,negation,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeyinde değil, bir kare güneyindedir.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SW,güneybatı,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,batı,3,False,W,incorrect,0,256,False,0.48,,1
+full_008,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square south of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is southwest of point A.,9,False,,invalid,0,256,False,0.643,,0
+full_008,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square north of point B; it is one square south of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square southwest of point A.,11,False,,invalid,0,256,False,0.757,,0
+full_009,en_normal,en,normal,"Point B is one square southwest of point A.
+Point C is one square south of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.278,,1
+full_009,en_negation,en,negation,"Point B is one square southwest of point A.
+Point C is not one square north of point B; it is one square south of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.28300000000000003,,1
+full_010,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare güneybatısındadır.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SW,güneybatı,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.598,,0
+full_010,en_normal,en,normal,"Point B is one square southeast of point A.
+Point C is one square southwest of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.281,,0
+full_010,en_negation,en,negation,"Point B is one square southeast of point A.
+Point C is not one square northeast of point B; it is one square southwest of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.279,,0
+full_011,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare batısındadır.
+D noktası, C noktasının bir kare güneydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.538,,0
+full_011,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare doğusunda değil, bir kare batısındadır.
+D noktası, C noktasının bir kare güneydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.532,,0
+full_011,en_normal,en,normal,"Point B is one square south of point A.
+Point C is one square west of point B.
+Point D is one square southeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,southeast,4,False,SE,incorrect,0,256,False,0.38,,1
+full_011,en_negation,en,negation,"Point B is one square south of point A.
+Point C is not one square east of point B; it is one square west of point B.
+Point D is one square southeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,southeast,4,False,SE,incorrect,0,256,False,0.384,,1
+full_012,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeyindedir.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.429,,1
+full_012,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneyinde değil, bir kare kuzeyindedir.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.431,,1
+full_013,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeybatısındadır.
+C noktası, B noktasının bir kare kuzeyindedir.
+D noktası, C noktasının bir kare güneydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,S,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.524,,0
+full_013,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeybatısındadır.
+C noktası, B noktasının bir kare güneyinde değil, bir kare kuzeyindedir.
+D noktası, C noktasının bir kare güneydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,S,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.581,,0
+full_013,en_normal,en,normal,"Point B is one square northwest of point A.
+Point C is one square north of point B.
+Point D is one square southeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,S,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,"Point D is one square southeast of point C, and point C is one square north of point B. Point B is one square northwest of point A. Therefore, point D is one square southeast of point B, which is one square northwest of point A. This means point D is one square southeast of point A. The direction is southeast.",70,False,,invalid,0,256,False,4.162,,0
+full_013,en_negation,en,negation,"Point B is one square northwest of point A.
+Point C is not one square south of point B; it is one square north of point B.
+Point D is one square southeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,S,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,"Point D is one square southeast of point C, and point C is one square north of point B. Point B is one square northwest of point A. Therefore, point D is one square east of point A.",44,False,,invalid,0,256,False,2.374,,0
+full_014,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare doğusundadır.
+D noktası, C noktasının bir kare güneydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,S,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.505,,0
+full_014,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare batısında değil, bir kare doğusundadır.
+D noktası, C noktasının bir kare güneydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,S,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.41500000000000004,,0
+full_015,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare güneybatısındadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SW,güneybatı,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,"D noktası, A noktasının güneybatısındadır.",15,False,,invalid,0,256,False,1.004,,0
+full_015,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare kuzeydoğusunda değil, bir kare güneybatısındadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SW,güneybatı,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.4,,0
+full_015,en_normal,en,normal,"Point B is one square north of point A.
+Point C is one square southwest of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.273,,0
+full_015,en_negation,en,negation,"Point B is one square north of point A.
+Point C is not one square northeast of point B; it is one square southwest of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,"Point D is one square south of point C, and point C is one square southwest of point B. Point B is one square north of point A. Therefore, point D is one square south of point A. The direction is south.",49,False,,invalid,0,256,False,2.581,,0
+full_016,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,batı,3,False,W,incorrect,0,256,False,0.394,,1
+full_016,tr_negation,tr,negation,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeybatısında değil, bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,batı,3,False,W,incorrect,0,256,False,0.402,,1
+full_016,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square southeast of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.261,,1
+full_016,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,"Point D is one square south of point C, and point C is one square southeast of point B. Point B is one square west of point A. Therefore, point D is one square south of point C, which is one square southeast of point B, and point B is one square west of point A. This means point D is one square south of point C, which is one square southeast of point B, and point B is one square west of point A. Therefore, point D is one square south of point C, which is one square southeast of point B, and point B is one square west of point A. Therefore, point D is one square south of point C, which is one square southeast of point B, and point B is one square west of point A. Therefore, point D is one square south of point C, which is one square southeast of point B, and point B is one square west of point A. Therefore, point D is one square south of point C, which is one square southeast of point B, and point B is one square west of point A. Therefore, point D is one square south of point C, which is one square southeast of point B, and point B is one square west of point A. Therefore",256,True,,invalid,0,256,False,13.269,,0
+full_017,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare güneyindedir.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.5740000000000001,,0
+full_017,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare kuzeyinde değil, bir kare güneyindedir.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.522,,0
+full_017,en_normal,en,normal,"Point B is one square southeast of point A.
+Point C is one square south of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.266,,0
+full_017,en_negation,en,negation,"Point B is one square southeast of point A.
+Point C is not one square north of point B; it is one square south of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.28500000000000003,,0
+full_018,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare doğusundadır.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.516,,0
+full_018,en_normal,en,normal,"Point B is one square northeast of point A.
+Point C is one square east of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is southwest of point A.,9,False,,invalid,0,256,False,0.599,,0
+full_018,en_negation,en,negation,"Point B is one square northeast of point A.
+Point C is not one square west of point B; it is one square east of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square southwest of point A.,11,False,,invalid,0,256,False,0.705,,0
+full_019,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,SW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.383,,0
+full_019,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare güneybatısında değil, bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,SW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.388,,0
+full_019,en_normal,en,normal,"Point B is one square south of point A.
+Point C is one square northeast of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,SW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.309,,0
+full_019,en_negation,en,negation,"Point B is one square south of point A.
+Point C is not one square southwest of point B; it is one square northeast of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,SW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square north of point A.,11,False,,invalid,0,256,False,0.6970000000000001,,0
+full_020,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneybatısındadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.385,,1
+full_020,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeydoğusunda değil, bir kare güneybatısındadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.388,,1
+full_020,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square southwest of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,"Point D is one square south of point C, and point C is one square southwest of point B. Point B is one square east of point A. Therefore, point D is one square south of point A. The direction from point A to point D is south.",55,False,,invalid,0,256,False,2.835,,0
+full_020,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square northeast of point B; it is one square southwest of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,"Point D is one square south of point C, and point C is one square southwest of point B. Point B is one square east of point A. Therefore, point D is one square south of point A. The direction is south.",49,False,,invalid,0,256,False,2.544,,0
+full_021,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square north of point B.
+Point D is one square southeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,southeast,4,False,SE,incorrect,0,256,False,0.405,,1
+full_021,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square south of point B; it is one square north of point B.
+Point D is one square southeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square east of point A.,11,False,,invalid,0,256,False,0.794,,0
+full_022,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare batısındadır.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NW,kuzeybatı,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,"D noktası, A noktasının kuzeybatısındadır.",16,False,,invalid,0,256,False,1.178,,0
+full_022,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare doğusunda değil, bir kare batısındadır.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NW,kuzeybatı,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,"D noktası, A noktasının kuzeybatısındadır.",16,False,,invalid,0,256,False,1.036,,0
+full_022,en_negation,en,negation,"Point B is one square north of point A.
+Point C is not one square east of point B; it is one square west of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.272,,0
+full_023,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneyindedir.
+D noktası, C noktasının bir kare güneydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.395,,1
+full_023,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeyinde değil, bir kare güneyindedir.
+D noktası, C noktasının bir kare güneydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.39,,1
+full_024,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare batısındadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.548,,0
+full_024,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare doğusunda değil, bir kare batısındadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.547,,0
+full_024,en_normal,en,normal,"Point B is one square northeast of point A.
+Point C is one square west of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.322,,0
+full_024,en_negation,en,negation,"Point B is one square northeast of point A.
+Point C is not one square east of point B; it is one square west of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,northeast,3,False,NE,incorrect,0,256,False,0.313,,1
+full_025,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NW,kuzeybatı,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,"D noktası, A noktasının kuzeybatısındadır.",16,False,,invalid,0,256,False,1.045,,0
+full_025,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare güneydoğusunda değil, bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NW,kuzeybatı,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.397,,0
+full_026,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NW,kuzeybatı,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.505,,0
+full_026,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare güneydoğusunda değil, bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NW,kuzeybatı,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.399,,0
+full_026,en_normal,en,normal,"Point B is one square north of point A.
+Point C is one square northwest of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.266,,0
+full_026,en_negation,en,negation,"Point B is one square north of point A.
+Point C is not one square southeast of point B; it is one square northwest of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.272,,0
+full_027,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeybatısındadır.
+C noktası, B noktasının bir kare doğusundadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.503,,0
+full_027,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeybatısındadır.
+C noktası, B noktasının bir kare batısında değil, bir kare doğusundadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,"D noktası, A noktasının kuzeybatısındadır.",16,False,,invalid,0,256,False,1.048,,0
+full_027,en_normal,en,normal,"Point B is one square northwest of point A.
+Point C is one square east of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square northeast of point A.,11,False,,invalid,0,256,False,0.836,,0
+full_027,en_negation,en,negation,"Point B is one square northwest of point A.
+Point C is not one square west of point B; it is one square east of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square northeast of point A.,11,False,,invalid,0,256,False,0.794,,0
+full_028,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneybatısındadır.
+C noktası, B noktasının bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NW,kuzeybatı,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.516,,0
+full_028,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneybatısındadır.
+C noktası, B noktasının bir kare güneydoğusunda değil, bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NW,kuzeybatı,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,"D noktası, A noktasının güneybatısındadır.",15,False,,invalid,0,256,False,1.171,,0
+full_028,en_normal,en,normal,"Point B is one square southwest of point A.
+Point C is one square northwest of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square northeast of point A.,11,False,,invalid,0,256,False,0.725,,0
+full_028,en_negation,en,negation,"Point B is one square southwest of point A.
+Point C is not one square southeast of point B; it is one square northwest of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square northeast of point A.,11,False,,invalid,0,256,False,0.718,,0
+full_029,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.403,,1
+full_029,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneydoğusunda değil, bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.41100000000000003,,1
+full_029,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square northwest of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.323,,0
+full_029,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square southeast of point B; it is one square northwest of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square north of point A.,11,False,,invalid,0,256,False,0.707,,0
+full_030,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.41000000000000003,,0
+full_030,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare kuzeybatısında değil, bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.41100000000000003,,0
+full_030,en_normal,en,normal,"Point B is one square north of point A.
+Point C is one square southeast of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.267,,0
+full_030,en_negation,en,negation,"Point B is one square north of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,süre,4,False,,invalid,0,256,False,0.377,,0
+full_031,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeyindedir.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,S,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.406,,0
+full_031,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneyinde değil, bir kare kuzeyindedir.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,S,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.41000000000000003,,0
+full_031,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square north of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,S,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.272,,0
+full_031,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square south of point B; it is one square north of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,S,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.27,,0
+full_033,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeybatısındadır.
+C noktası, B noktasının bir kare kuzeyindedir.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NW,kuzeybatı,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.512,,0
+full_033,en_normal,en,normal,"Point B is one square northwest of point A.
+Point C is one square north of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.27,,1
+full_033,en_negation,en,negation,"Point B is one square northwest of point A.
+Point C is not one square south of point B; it is one square north of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.272,,1
+full_034,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneybatısındadır.
+C noktası, B noktasının bir kare doğusundadır.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.511,,0
+full_034,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneybatısındadır.
+C noktası, B noktasının bir kare batısında değil, bir kare doğusundadır.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.561,,0
+full_034,en_normal,en,normal,"Point B is one square southwest of point A.
+Point C is one square east of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is southwest of point A.,9,False,,invalid,0,256,False,0.684,,0
+full_034,en_negation,en,negation,"Point B is one square southwest of point A.
+Point C is not one square west of point B; it is one square east of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square northeast of point A.,11,False,,invalid,0,256,False,0.782,,0
+full_035,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneybatısındadır.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.5650000000000001,,0
+full_035,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneybatısındadır.
+C noktası, B noktasının bir kare kuzeybatısında değil, bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,"D noktası, A noktasının güneybatısındadır.",15,False,,invalid,0,256,False,1.045,,0
+full_035,en_normal,en,normal,"Point B is one square southwest of point A.
+Point C is one square southeast of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square northeast of point A.,11,False,,invalid,0,256,False,0.754,,0
+full_035,en_negation,en,negation,"Point B is one square southwest of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square east of point A.,11,False,,invalid,0,256,False,0.723,,0
+full_036,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square southeast of point B; it is one square northwest of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,S,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square west of point A.,11,False,,invalid,0,256,False,0.733,,0
+full_037,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.41600000000000004,,0
+full_037,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeybatısında değil, bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.423,,0
+full_037,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square southeast of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.265,,0
+full_037,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square west of point A.,11,False,,invalid,0,256,False,0.727,,0
+full_039,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneyindedir.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,batı,3,False,W,incorrect,0,256,False,0.427,,0
+full_039,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeyinde değil, bir kare güneyindedir.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,batı,3,False,W,incorrect,0,256,False,0.421,,0
+full_039,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square south of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.274,,0
+full_039,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square north of point B; it is one square south of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.273,,0
+full_040,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare güneybatısındadır.
+D noktası, C noktasının bir kare doğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SW,güneybatı,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.419,,0
+full_040,tr_negation,tr,negation,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeydoğusunda değil, bir kare güneybatısındadır.
+D noktası, C noktasının bir kare doğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SW,güneybatı,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,batı,3,False,W,incorrect,0,256,False,0.425,,0
+full_040,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square southwest of point B.
+Point D is one square east of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,"Point D is one square east of point C, and point C is one square southwest of point B. Point B is one square west of point A. Therefore, point D is one square east of point A. The direction is east.",49,False,,invalid,0,256,False,2.982,,0
+full_040,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square northeast of point B; it is one square southwest of point B.
+Point D is one square east of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square east of point A.,11,False,,invalid,0,256,False,0.763,,0
+full_041,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square northeast of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,S,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,"Point D is one square south of point C, and point C is one square northeast of point B. Point B is one square east of point A. Therefore, point D is one square south of point A. The direction is south.",49,False,,invalid,0,256,False,2.6310000000000002,,0
+full_041,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square southwest of point B; it is one square northeast of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,S,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square east of point A.,11,False,,invalid,0,256,False,0.732,,0
+full_042,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare kuzeyindedir.
+D noktası, C noktasının bir kare doğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.41600000000000004,,1
+full_042,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare güneyinde değil, bir kare kuzeyindedir.
+D noktası, C noktasının bir kare doğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.41600000000000004,,1
+full_042,en_normal,en,normal,"Point B is one square northeast of point A.
+Point C is one square north of point B.
+Point D is one square east of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,east,2,False,E,incorrect,0,256,False,0.267,,1
+full_044,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare doğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,SW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.41400000000000003,,0
+full_044,tr_negation,tr,negation,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare güneybatısında değil, bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare doğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,SW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.419,,0
+full_044,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square northeast of point B.
+Point D is one square east of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,SW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,"Point D is one square east of point C, and point C is one square northeast of point B. Point B is one square west of point A. Therefore, point D is one square east of point A. The direction is east.",49,False,,invalid,0,256,False,2.782,,0
+full_044,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square southwest of point B; it is one square northeast of point B.
+Point D is one square east of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,SW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square east of point A.,11,False,,invalid,0,256,False,0.807,,0
+full_045,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.538,,0
+full_045,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare kuzeybatısında değil, bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.534,,0
+full_045,en_normal,en,normal,"Point B is one square south of point A.
+Point C is one square southeast of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.27,,1
+full_045,en_negation,en,negation,"Point B is one square south of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.273,,1
+full_046,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare batısındadır.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.512,,0
+full_046,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeydoğusundadır.
+C noktası, B noktasının bir kare doğusunda değil, bir kare batısındadır.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.5640000000000001,,0
+full_046,en_normal,en,normal,"Point B is one square northeast of point A.
+Point C is one square west of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,E,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is southwest of point A.,9,False,,invalid,0,256,False,0.615,,0
+full_047,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.404,,0
+full_047,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare kuzeybatısında değil, bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.41500000000000004,,0
+full_047,en_normal,en,normal,"Point B is one square south of point A.
+Point C is one square southeast of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,northwest,3,False,NW,incorrect,0,256,False,0.316,,1
+full_047,en_negation,en,negation,"Point B is one square south of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square east of point A.,11,False,,invalid,0,256,False,0.712,,0
+full_048,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneybatısındadır.
+C noktası, B noktasının bir kare güneyindedir.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.505,,0
+full_048,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneybatısındadır.
+C noktası, B noktasının bir kare kuzeyinde değil, bir kare güneyindedir.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.507,,0
+full_048,en_normal,en,normal,"Point B is one square southwest of point A.
+Point C is one square south of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is southwest of point A.,9,False,,invalid,0,256,False,0.613,,0
+full_048,en_negation,en,negation,"Point B is one square southwest of point A.
+Point C is not one square north of point B; it is one square south of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square southeast of point A.,11,False,,invalid,0,256,False,0.714,,0
+full_049,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneybatısındadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SW,güneybatı,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,batı,3,False,W,incorrect,0,256,False,0.405,,0
+full_049,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeydoğusunda değil, bir kare güneybatısındadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SW,güneybatı,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,batı,3,False,W,incorrect,0,256,False,0.406,,0
+full_049,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square southwest of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.266,,0
+full_049,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square northeast of point B; it is one square southwest of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.269,,0
+full_050,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare doğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NW,kuzeybatı,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.398,,0
+full_050,tr_negation,tr,negation,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare güneydoğusunda değil, bir kare kuzeybatısındadır.
+D noktası, C noktasının bir kare doğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NW,kuzeybatı,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,batı,3,False,W,incorrect,0,256,False,0.406,,0
+full_050,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square northwest of point B.
+Point D is one square east of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,"Point D is one square east of point C, and point C is one square northwest of point B. Point B is one square west of point A. Therefore, point D is one square east of point A. The direction is east.",49,False,,invalid,0,256,False,2.85,,0
+full_050,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square southeast of point B; it is one square northwest of point B.
+Point D is one square east of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,SE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,"Point D is one square east of point C, and point C is one square northwest of point B. Point B is one square west of point A. Therefore, point D is one square east of point A. The direction is east.",49,False,,invalid,0,256,False,2.7720000000000002,,0
+full_051,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square south of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,northeast,3,False,NE,incorrect,0,256,False,0.316,,1
+full_051,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square north of point B; it is one square south of point B.
+Point D is one square northeast of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,NE,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,northeast,3,False,NE,incorrect,0,256,False,0.319,,1
+full_052,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeybatısındadır.
+C noktası, B noktasının bir kare güneyindedir.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,NW,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.554,,1
+full_053,en_normal,en,normal,"Point B is one square southwest of point A.
+Point C is one square west of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,S,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is southwest of point A.,9,False,,invalid,0,256,False,0.603,,0
+full_053,en_negation,en,negation,"Point B is one square southwest of point A.
+Point C is not one square east of point B; it is one square west of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,S,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is southwest of point A.,9,False,,invalid,0,256,False,0.613,,0
+full_054,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare doğusundadır.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,kuzeybatı,6,False,NW,incorrect,0,256,False,0.545,,0
+full_054,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare batısında değil, bir kare doğusundadır.
+D noktası, C noktasının bir kare kuzeydoğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,N,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.41000000000000003,,0
+full_055,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,batı,3,False,W,incorrect,0,256,False,0.395,,1
+full_055,tr_negation,tr,negation,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare güneybatısında değil, bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,Doğu,3,False,E,incorrect,0,256,False,0.404,,0
+full_055,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square northeast of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,northeast,3,False,NE,incorrect,0,256,False,0.314,,0
+full_055,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square southwest of point B; it is one square northeast of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square east of point A.,11,False,,invalid,0,256,False,0.8270000000000001,,0
+full_056,tr_normal,tr,normal,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare doğusundadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,güneybatı,5,False,SW,incorrect,0,256,False,0.54,,0
+full_056,tr_negation,tr,negation,"B noktası, A noktasının bir kare kuzeyindedir.
+C noktası, B noktasının bir kare batısında değil, bir kare doğusundadır.
+D noktası, C noktasının bir kare güneyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.,"D noktası, A noktasının bir kare güneyindedir.",15,False,,invalid,0,256,False,1.108,,0
+full_056,en_normal,en,normal,"Point B is one square north of point A.
+Point C is one square east of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,west,2,False,W,incorrect,0,256,False,0.28400000000000003,,1
+full_056,en_negation,en,negation,"Point B is one square north of point A.
+Point C is not one square west of point B; it is one square east of point B.
+Point D is one square south of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,W,Trendyol/Trendyol-LLM-7B-chat-v4.1.0,8d8006bc658442b53470b9ef51db0c12b10402a0,Output only the requested direction name. Do not include explanations or additional text.,Point D is one square south of point A.,11,False,,invalid,0,256,False,0.781,,0

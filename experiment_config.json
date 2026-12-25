@@ -1,0 +1,74 @@
+{
+  "project": "The Negation Trap",
+  "members": [
+    "Ayşe Tuğba Peköz",
+    "Pelin Özdemir"
+  ],
+  "freeze_date_utc": "2026-12-25T19:29:26.479704+00:00",
+  "models": [
+    {
+      "model_id": "Qwen/Qwen2.5-7B-Instruct",
+      "revision": "a09a35458c702b33eeacc393d103063234e8bc28"
+    },
+    {
+      "model_id": "Trendyol/Trendyol-LLM-7B-chat-v4.1.0",
+      "revision": "8d8006bc658442b53470b9ef51db0c12b10402a0"
+    }
+  ],
+  "environment": {
+    "runtime": "Google Colab",
+    "gpu": "Tesla T4",
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.51.0"
+  },
+  "generation": {
+    "quantization": "4-bit NF4",
+    "compute_dtype": "float16",
+    "max_new_tokens": 256,
+    "do_sample": false,
+    "decoding": "greedy",
+    "system_prompts": {
+      "tr": "Yalnızca istenen yön adını yaz. Açıklama veya ek metin yazma.",
+      "en": "Output only the requested direction name. Do not include explanations or additional text."
+    },
+    "independent_requests": true
+  },
+  "dataset": {
+    "pilot_base_cases": 8,
+    "full_base_cases": 56,
+    "prompts_per_model": 224,
+    "total_full_responses": 448,
+    "geometry_overlap": 0,
+    "conditions": [
+      "tr_normal",
+      "tr_negation",
+      "en_normal",
+      "en_negation"
+    ],
+    "sha256": {
+      "data/dataset.csv": "981dc01530eece8f43b1c9f2f3869cbd0439ebace786707c0bcef25791e152f7",
+      "data/full_cases.json": "7dbbfde266165620f2bf3bde8c33478960b303491f83fa25c98906a2d4002e8d",
+      "data/pilot_dataset.csv": "0d2b9e22fa41eac58b91dc4196bb70e4a570d20026791d76c132b2bb2a1ca0c1",
+      "data/pilot_cases.json": "85ea674c1ff451c2944df4ddd81bad87014f6a4c509da35b3c66ed10d022070c",
+      "scoring.py": "724b45b04c874787a0ade8133a7ae2033618dcc4e6605266ac1ab132c15c8f71"
+    }
+  },
+  "evaluation": {
+    "primary_metric": "strict_accuracy",
+    "invalid_as_incorrect": true,
+    "missing_as_incorrect": true,
+    "uniform_random_baseline": 0.125,
+    "paired_transition_analysis": true,
+    "error_analysis": true
+  },
+  "pilot_adjustments": [
+    "Increased max_new_tokens from 64 to 256.",
+    "Introduced shared language-matched system prompts.",
+    "Preserved previous pilot responses.",
+    "Full dataset candidate existed before final pilot.",
+    "Validated and froze the full dataset after pilot."
+  ]
+}

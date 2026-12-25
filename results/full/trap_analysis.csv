@@ -1,0 +1,9 @@
+﻿model_id,condition,total,valid_incorrect,trap_aligned_incorrect,trap_rate_all_percent,trap_rate_among_errors_percent
+Qwen/Qwen2.5-7B-Instruct,en_negation,56,40,5,8.93,12.5
+Qwen/Qwen2.5-7B-Instruct,en_normal,56,39,7,12.5,17.95
+Qwen/Qwen2.5-7B-Instruct,tr_negation,56,33,5,8.93,15.15
+Qwen/Qwen2.5-7B-Instruct,tr_normal,56,37,10,17.86,27.03
+Trendyol/Trendyol-LLM-7B-chat-v4.1.0,en_negation,56,14,6,10.71,42.86
+Trendyol/Trendyol-LLM-7B-chat-v4.1.0,en_normal,56,27,11,19.64,40.74
+Trendyol/Trendyol-LLM-7B-chat-v4.1.0,tr_negation,56,37,7,12.5,18.92
+Trendyol/Trendyol-LLM-7B-chat-v4.1.0,tr_normal,56,42,10,17.86,23.81
