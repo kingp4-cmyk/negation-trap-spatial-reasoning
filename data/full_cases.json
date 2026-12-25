@@ -1,0 +1,2578 @@
+[
+  {
+    "case_id": "full_001",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "NE"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "E"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "N"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NE",
+    "trap_direction": "N",
+    "negated_relation_index": 1,
+    "negated_direction": "W",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1
+      ],
+      "C": [
+        2,
+        1
+      ],
+      "D": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": "full_002",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "N"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "W"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NE"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "N",
+    "trap_direction": "NE",
+    "negated_relation_index": 1,
+    "negated_direction": "E",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1
+      ],
+      "C": [
+        -1,
+        1
+      ],
+      "D": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": "full_003",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "SE"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "W"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NW"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "W",
+    "trap_direction": "E",
+    "negated_relation_index": 1,
+    "negated_direction": "E",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        -1
+      ],
+      "C": [
+        0,
+        -1
+      ],
+      "D": [
+        -1,
+        0
+      ]
+    }
+  },
+  {
+    "case_id": "full_004",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "SE"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "NE"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NW"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NE",
+    "trap_direction": "SW",
+    "negated_relation_index": 1,
+    "negated_direction": "SW",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        -1
+      ],
+      "C": [
+        2,
+        0
+      ],
+      "D": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": "full_005",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "NE"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SE"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "SW"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SE",
+    "trap_direction": "NW",
+    "negated_relation_index": 1,
+    "negated_direction": "NW",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1
+      ],
+      "C": [
+        2,
+        0
+      ],
+      "D": [
+        1,
+        -1
+      ]
+    }
+  },
+  {
+    "case_id": "full_006",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "W"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "N"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "SW"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "W",
+    "trap_direction": "SW",
+    "negated_relation_index": 1,
+    "negated_direction": "S",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        0
+      ],
+      "C": [
+        -1,
+        1
+      ],
+      "D": [
+        -2,
+        0
+      ]
+    }
+  },
+  {
+    "case_id": "full_007",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "E"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "NW"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "W"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NW",
+    "trap_direction": "SE",
+    "negated_relation_index": 1,
+    "negated_direction": "SE",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "C": [
+        0,
+        1
+      ],
+      "D": [
+        -1,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": "full_008",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "W"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "S"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "SW"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SW",
+    "trap_direction": "W",
+    "negated_relation_index": 1,
+    "negated_direction": "N",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        0
+      ],
+      "C": [
+        -1,
+        -1
+      ],
+      "D": [
+        -2,
+        -2
+      ]
+    }
+  },
+  {
+    "case_id": "full_009",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "SW"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "S"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "W"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SW",
+    "trap_direction": "W",
+    "negated_relation_index": 1,
+    "negated_direction": "N",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        -1
+      ],
+      "C": [
+        -1,
+        -2
+      ],
+      "D": [
+        -2,
+        -2
+      ]
+    }
+  },
+  {
+    "case_id": "full_010",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "SE"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SW"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NW"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SW",
+    "trap_direction": "NE",
+    "negated_relation_index": 1,
+    "negated_direction": "NE",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        -1
+      ],
+      "C": [
+        0,
+        -2
+      ],
+      "D": [
+        -1,
+        -1
+      ]
+    }
+  },
+  {
+    "case_id": "full_011",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "S"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "W"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "SE"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "S",
+    "trap_direction": "SE",
+    "negated_relation_index": 1,
+    "negated_direction": "E",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        -1
+      ],
+      "C": [
+        -1,
+        -1
+      ],
+      "D": [
+        0,
+        -2
+      ]
+    }
+  },
+  {
+    "case_id": "full_012",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "E"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "N"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NE"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NE",
+    "trap_direction": "E",
+    "negated_relation_index": 1,
+    "negated_direction": "S",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "C": [
+        1,
+        1
+      ],
+      "D": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": "full_013",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "NW"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "N"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "SE"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "N",
+    "trap_direction": "S",
+    "negated_relation_index": 1,
+    "negated_direction": "S",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        1
+      ],
+      "C": [
+        -1,
+        2
+      ],
+      "D": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": "full_014",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "S"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "E"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "SE"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SE",
+    "trap_direction": "S",
+    "negated_relation_index": 1,
+    "negated_direction": "W",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        -1
+      ],
+      "C": [
+        1,
+        -1
+      ],
+      "D": [
+        2,
+        -2
+      ]
+    }
+  },
+  {
+    "case_id": "full_015",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "N"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SW"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "S"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SW",
+    "trap_direction": "NE",
+    "negated_relation_index": 1,
+    "negated_direction": "NE",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1
+      ],
+      "C": [
+        -1,
+        0
+      ],
+      "D": [
+        -1,
+        -1
+      ]
+    }
+  },
+  {
+    "case_id": "full_016",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "W"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SE"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "S"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "S",
+    "trap_direction": "W",
+    "negated_relation_index": 1,
+    "negated_direction": "NW",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        0
+      ],
+      "C": [
+        0,
+        -1
+      ],
+      "D": [
+        0,
+        -2
+      ]
+    }
+  },
+  {
+    "case_id": "full_017",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "SE"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "S"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NW"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "S",
+    "trap_direction": "N",
+    "negated_relation_index": 1,
+    "negated_direction": "N",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        -1
+      ],
+      "C": [
+        1,
+        -2
+      ],
+      "D": [
+        0,
+        -1
+      ]
+    }
+  },
+  {
+    "case_id": "full_018",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "NE"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "E"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "SW"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "E",
+    "trap_direction": "W",
+    "negated_relation_index": 1,
+    "negated_direction": "W",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1
+      ],
+      "C": [
+        2,
+        1
+      ],
+      "D": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "case_id": "full_019",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "S"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "NE"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "N"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NE",
+    "trap_direction": "SW",
+    "negated_relation_index": 1,
+    "negated_direction": "SW",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        -1
+      ],
+      "C": [
+        1,
+        0
+      ],
+      "D": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": "full_020",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "E"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SW"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "S"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "S",
+    "trap_direction": "E",
+    "negated_relation_index": 1,
+    "negated_direction": "NE",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "C": [
+        0,
+        -1
+      ],
+      "D": [
+        0,
+        -2
+      ]
+    }
+  },
+  {
+    "case_id": "full_021",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "E"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "N"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "SE"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "E",
+    "trap_direction": "SE",
+    "negated_relation_index": 1,
+    "negated_direction": "S",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "C": [
+        1,
+        1
+      ],
+      "D": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "case_id": "full_022",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "N"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "W"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NW"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NW",
+    "trap_direction": "N",
+    "negated_relation_index": 1,
+    "negated_direction": "E",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1
+      ],
+      "C": [
+        -1,
+        1
+      ],
+      "D": [
+        -2,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": "full_023",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "E"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "S"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "SE"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SE",
+    "trap_direction": "E",
+    "negated_relation_index": 1,
+    "negated_direction": "N",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "C": [
+        1,
+        -1
+      ],
+      "D": [
+        2,
+        -2
+      ]
+    }
+  },
+  {
+    "case_id": "full_024",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "NE"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "W"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "N"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "N",
+    "trap_direction": "NE",
+    "negated_relation_index": 1,
+    "negated_direction": "E",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1
+      ],
+      "C": [
+        0,
+        1
+      ],
+      "D": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": "full_025",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "S"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "NW"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "N"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NW",
+    "trap_direction": "SE",
+    "negated_relation_index": 1,
+    "negated_direction": "SE",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        -1
+      ],
+      "C": [
+        -1,
+        0
+      ],
+      "D": [
+        -1,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": "full_026",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "N"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "NW"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "S"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NW",
+    "trap_direction": "SE",
+    "negated_relation_index": 1,
+    "negated_direction": "SE",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1
+      ],
+      "C": [
+        -1,
+        2
+      ],
+      "D": [
+        -1,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": "full_027",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "NW"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "E"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "N"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "N",
+    "trap_direction": "NW",
+    "negated_relation_index": 1,
+    "negated_direction": "W",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        1
+      ],
+      "C": [
+        0,
+        1
+      ],
+      "D": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": "full_028",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "SW"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "NW"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NE"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NW",
+    "trap_direction": "SE",
+    "negated_relation_index": 1,
+    "negated_direction": "SE",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        -1
+      ],
+      "C": [
+        -2,
+        0
+      ],
+      "D": [
+        -1,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": "full_029",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "E"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "NW"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "N"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "N",
+    "trap_direction": "E",
+    "negated_relation_index": 1,
+    "negated_direction": "SE",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "C": [
+        0,
+        1
+      ],
+      "D": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": "full_030",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "N"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SE"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "S"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SE",
+    "trap_direction": "NW",
+    "negated_relation_index": 1,
+    "negated_direction": "NW",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1
+      ],
+      "C": [
+        1,
+        0
+      ],
+      "D": [
+        1,
+        -1
+      ]
+    }
+  },
+  {
+    "case_id": "full_031",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "E"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "N"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "W"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "N",
+    "trap_direction": "S",
+    "negated_relation_index": 1,
+    "negated_direction": "S",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "C": [
+        1,
+        1
+      ],
+      "D": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": "full_032",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "W"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "S"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NW"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "W",
+    "trap_direction": "NW",
+    "negated_relation_index": 1,
+    "negated_direction": "N",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        0
+      ],
+      "C": [
+        -1,
+        -1
+      ],
+      "D": [
+        -2,
+        0
+      ]
+    }
+  },
+  {
+    "case_id": "full_033",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "NW"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "N"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "W"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NW",
+    "trap_direction": "W",
+    "negated_relation_index": 1,
+    "negated_direction": "S",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        1
+      ],
+      "C": [
+        -1,
+        2
+      ],
+      "D": [
+        -2,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": "full_034",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "SW"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "E"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NE"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "E",
+    "trap_direction": "W",
+    "negated_relation_index": 1,
+    "negated_direction": "W",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        -1
+      ],
+      "C": [
+        0,
+        -1
+      ],
+      "D": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "case_id": "full_035",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "SW"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SE"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NE"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SE",
+    "trap_direction": "NW",
+    "negated_relation_index": 1,
+    "negated_direction": "NW",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        -1
+      ],
+      "C": [
+        0,
+        -2
+      ],
+      "D": [
+        1,
+        -1
+      ]
+    }
+  },
+  {
+    "case_id": "full_036",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "W"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "NW"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "S"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "W",
+    "trap_direction": "S",
+    "negated_relation_index": 1,
+    "negated_direction": "SE",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        0
+      ],
+      "C": [
+        -2,
+        1
+      ],
+      "D": [
+        -2,
+        0
+      ]
+    }
+  },
+  {
+    "case_id": "full_037",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "E"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SE"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "W"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SE",
+    "trap_direction": "NW",
+    "negated_relation_index": 1,
+    "negated_direction": "NW",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "C": [
+        2,
+        -1
+      ],
+      "D": [
+        1,
+        -1
+      ]
+    }
+  },
+  {
+    "case_id": "full_038",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "N"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SW"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "W"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "W",
+    "trap_direction": "N",
+    "negated_relation_index": 1,
+    "negated_direction": "NE",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1
+      ],
+      "C": [
+        -1,
+        0
+      ],
+      "D": [
+        -2,
+        0
+      ]
+    }
+  },
+  {
+    "case_id": "full_039",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "E"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "S"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "W"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "S",
+    "trap_direction": "N",
+    "negated_relation_index": 1,
+    "negated_direction": "N",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "C": [
+        1,
+        -1
+      ],
+      "D": [
+        0,
+        -1
+      ]
+    }
+  },
+  {
+    "case_id": "full_040",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "W"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SW"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "E"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SW",
+    "trap_direction": "NE",
+    "negated_relation_index": 1,
+    "negated_direction": "NE",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        0
+      ],
+      "C": [
+        -2,
+        -1
+      ],
+      "D": [
+        -1,
+        -1
+      ]
+    }
+  },
+  {
+    "case_id": "full_041",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "E"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "NE"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "S"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "E",
+    "trap_direction": "S",
+    "negated_relation_index": 1,
+    "negated_direction": "SW",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "C": [
+        2,
+        1
+      ],
+      "D": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "case_id": "full_042",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "NE"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "N"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "E"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NE",
+    "trap_direction": "E",
+    "negated_relation_index": 1,
+    "negated_direction": "S",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1
+      ],
+      "C": [
+        1,
+        2
+      ],
+      "D": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": "full_043",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "N"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SE"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "E"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "E",
+    "trap_direction": "N",
+    "negated_relation_index": 1,
+    "negated_direction": "NW",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1
+      ],
+      "C": [
+        1,
+        0
+      ],
+      "D": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "case_id": "full_044",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "W"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "NE"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "E"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NE",
+    "trap_direction": "SW",
+    "negated_relation_index": 1,
+    "negated_direction": "SW",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        0
+      ],
+      "C": [
+        0,
+        1
+      ],
+      "D": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": "full_045",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "S"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SE"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "W"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "S",
+    "trap_direction": "W",
+    "negated_relation_index": 1,
+    "negated_direction": "NW",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        -1
+      ],
+      "C": [
+        1,
+        -2
+      ],
+      "D": [
+        0,
+        -2
+      ]
+    }
+  },
+  {
+    "case_id": "full_046",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "NE"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "W"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "SW"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "W",
+    "trap_direction": "E",
+    "negated_relation_index": 1,
+    "negated_direction": "E",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        1
+      ],
+      "C": [
+        0,
+        1
+      ],
+      "D": [
+        -1,
+        0
+      ]
+    }
+  },
+  {
+    "case_id": "full_047",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "S"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SE"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "N"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SE",
+    "trap_direction": "NW",
+    "negated_relation_index": 1,
+    "negated_direction": "NW",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        -1
+      ],
+      "C": [
+        1,
+        -2
+      ],
+      "D": [
+        1,
+        -1
+      ]
+    }
+  },
+  {
+    "case_id": "full_048",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "SW"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "S"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NE"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "S",
+    "trap_direction": "N",
+    "negated_relation_index": 1,
+    "negated_direction": "N",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        -1
+      ],
+      "C": [
+        -1,
+        -2
+      ],
+      "D": [
+        0,
+        -1
+      ]
+    }
+  },
+  {
+    "case_id": "full_049",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "E"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SW"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "W"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SW",
+    "trap_direction": "NE",
+    "negated_relation_index": 1,
+    "negated_direction": "NE",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "C": [
+        0,
+        -1
+      ],
+      "D": [
+        -1,
+        -1
+      ]
+    }
+  },
+  {
+    "case_id": "full_050",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "W"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "NW"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "E"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NW",
+    "trap_direction": "SE",
+    "negated_relation_index": 1,
+    "negated_direction": "SE",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        0
+      ],
+      "C": [
+        -2,
+        1
+      ],
+      "D": [
+        -1,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": "full_051",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "E"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "S"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NE"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "E",
+    "trap_direction": "NE",
+    "negated_relation_index": 1,
+    "negated_direction": "N",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "C": [
+        1,
+        -1
+      ],
+      "D": [
+        2,
+        0
+      ]
+    }
+  },
+  {
+    "case_id": "full_052",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "NW"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "S"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "W"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "W",
+    "trap_direction": "NW",
+    "negated_relation_index": 1,
+    "negated_direction": "N",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        1
+      ],
+      "C": [
+        -1,
+        0
+      ],
+      "D": [
+        -2,
+        0
+      ]
+    }
+  },
+  {
+    "case_id": "full_053",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "SW"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "W"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "S"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SW",
+    "trap_direction": "S",
+    "negated_relation_index": 1,
+    "negated_direction": "E",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        -1
+      ],
+      "C": [
+        -2,
+        -1
+      ],
+      "D": [
+        -2,
+        -2
+      ]
+    }
+  },
+  {
+    "case_id": "full_054",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "N"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "E"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NE"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NE",
+    "trap_direction": "N",
+    "negated_relation_index": 1,
+    "negated_direction": "W",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1
+      ],
+      "C": [
+        1,
+        1
+      ],
+      "D": [
+        2,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": "full_055",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "W"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "NE"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "N"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "N",
+    "trap_direction": "W",
+    "negated_relation_index": 1,
+    "negated_direction": "SW",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        0
+      ],
+      "C": [
+        0,
+        1
+      ],
+      "D": [
+        0,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": "full_056",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "N"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "E"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "S"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "E",
+    "trap_direction": "W",
+    "negated_relation_index": 1,
+    "negated_direction": "W",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        1
+      ],
+      "C": [
+        1,
+        1
+      ],
+      "D": [
+        1,
+        0
+      ]
+    }
+  }
+]

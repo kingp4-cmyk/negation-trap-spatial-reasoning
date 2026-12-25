@@ -1,0 +1,34 @@
+test_all_directions_and_inverse (test_answer_calculator.AnswerCalculatorTests.test_all_directions_and_inverse) ... ok
+test_all_labels_are_unique_and_cover_directions (test_answer_calculator.AnswerCalculatorTests.test_all_labels_are_unique_and_cover_directions) ... ok
+test_consistent_triangle (test_answer_calculator.AnswerCalculatorTests.test_consistent_triangle) ... ok
+test_contradiction_rejected (test_answer_calculator.AnswerCalculatorTests.test_contradiction_rejected) ... ok
+test_disconnected_rejected (test_answer_calculator.AnswerCalculatorTests.test_disconnected_rejected) ... ok
+test_invalid_direction_rejected (test_answer_calculator.AnswerCalculatorTests.test_invalid_direction_rejected) ... ok
+test_invalid_slope_rejected (test_answer_calculator.AnswerCalculatorTests.test_invalid_slope_rejected) ... ok
+test_nonqueried_overlap_rejected (test_answer_calculator.AnswerCalculatorTests.test_nonqueried_overlap_rejected) ... ok
+test_query_unknown_entity_rejected (test_answer_calculator.AnswerCalculatorTests.test_query_unknown_entity_rejected) ... ok
+test_reverse_and_shuffled_relation_order (test_answer_calculator.AnswerCalculatorTests.test_reverse_and_shuffled_relation_order) ... ok
+test_same_entity_invalid (test_answer_calculator.AnswerCalculatorTests.test_same_entity_invalid) ... ok
+test_three_step_path (test_answer_calculator.AnswerCalculatorTests.test_three_step_path) ... ok
+test_zero_displacement_invalid (test_answer_calculator.AnswerCalculatorTests.test_zero_displacement_invalid) ... ok
+test_balanced_disjoint_unique_cases (test_dataset_generator.DatasetTests.test_balanced_disjoint_unique_cases) ... ok
+test_export (test_dataset_generator.DatasetTests.test_export) ... ok
+test_fixed_seed_and_variant_matching (test_dataset_generator.DatasetTests.test_fixed_seed_and_variant_matching) ... ok
+test_geometry_and_diagnostic (test_dataset_generator.DatasetTests.test_geometry_and_diagnostic) ... ok
+test_row_contract (test_dataset_generator.DatasetTests.test_row_contract) ... ok
+test_dataset_contract (test_pipeline.PipelineTests.test_dataset_contract) ... ok
+test_determinism (test_pipeline.PipelineTests.test_determinism) ... ok
+test_pilot_is_disjoint_from_full (test_pipeline.PipelineTests.test_pilot_is_disjoint_from_full) ... ok
+test_all_canonical_labels (test_scoring.ScoringTests.test_all_canonical_labels) ... ok
+test_english_mixed_case_and_whitespace (test_scoring.ScoringTests.test_english_mixed_case_and_whitespace) ... ok
+test_invalid_answer_forms (test_scoring.ScoringTests.test_invalid_answer_forms) ... ok
+test_invalid_expected_or_language_is_configuration_error (test_scoring.ScoringTests.test_invalid_expected_or_language_is_configuration_error) ... ok
+test_missing (test_scoring.ScoringTests.test_missing) ... ok
+test_no_substring_matching (test_scoring.ScoringTests.test_no_substring_matching) ... ok
+test_turkish_case_normalization (test_scoring.ScoringTests.test_turkish_case_normalization) ... ok
+test_wrong_valid_direction (test_scoring.ScoringTests.test_wrong_valid_direction) ... ok
+
+----------------------------------------------------------------------
+Ran 29 tests in 0.435s
+
+OK
