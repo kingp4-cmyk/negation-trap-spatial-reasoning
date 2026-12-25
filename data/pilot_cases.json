@@ -1,0 +1,370 @@
+[
+  {
+    "case_id": "pilot_001",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "W"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SE"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "E"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SE",
+    "trap_direction": "NW",
+    "negated_relation_index": 1,
+    "negated_direction": "NW",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        0
+      ],
+      "C": [
+        0,
+        -1
+      ],
+      "D": [
+        1,
+        -1
+      ]
+    }
+  },
+  {
+    "case_id": "pilot_002",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "SE"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "E"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NW"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "E",
+    "trap_direction": "W",
+    "negated_relation_index": 1,
+    "negated_direction": "W",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        -1
+      ],
+      "C": [
+        2,
+        -1
+      ],
+      "D": [
+        1,
+        0
+      ]
+    }
+  },
+  {
+    "case_id": "pilot_003",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "W"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "S"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "E"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "S",
+    "trap_direction": "N",
+    "negated_relation_index": 1,
+    "negated_direction": "N",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        0
+      ],
+      "C": [
+        -1,
+        -1
+      ],
+      "D": [
+        0,
+        -1
+      ]
+    }
+  },
+  {
+    "case_id": "pilot_004",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "W"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "N"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NW"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NW",
+    "trap_direction": "W",
+    "negated_relation_index": 1,
+    "negated_direction": "S",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        0
+      ],
+      "C": [
+        -1,
+        1
+      ],
+      "D": [
+        -2,
+        2
+      ]
+    }
+  },
+  {
+    "case_id": "pilot_005",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "E"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "NE"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "W"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "NE",
+    "trap_direction": "SW",
+    "negated_relation_index": 1,
+    "negated_direction": "SW",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        0
+      ],
+      "C": [
+        2,
+        1
+      ],
+      "D": [
+        1,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": "pilot_006",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "SE"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "N"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "NW"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "N",
+    "trap_direction": "S",
+    "negated_relation_index": 1,
+    "negated_direction": "S",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        1,
+        -1
+      ],
+      "C": [
+        1,
+        0
+      ],
+      "D": [
+        0,
+        1
+      ]
+    }
+  },
+  {
+    "case_id": "pilot_007",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "W"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "SW"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "N"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "W",
+    "trap_direction": "N",
+    "negated_relation_index": 1,
+    "negated_direction": "NE",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        -1,
+        0
+      ],
+      "C": [
+        -2,
+        -1
+      ],
+      "D": [
+        -2,
+        0
+      ]
+    }
+  },
+  {
+    "case_id": "pilot_008",
+    "relations": [
+      {
+        "subject": "B",
+        "reference": "A",
+        "direction": "S"
+      },
+      {
+        "subject": "C",
+        "reference": "B",
+        "direction": "W"
+      },
+      {
+        "subject": "D",
+        "reference": "C",
+        "direction": "SW"
+      }
+    ],
+    "query": {
+      "subject": "D",
+      "reference": "A"
+    },
+    "expected_direction": "SW",
+    "trap_direction": "S",
+    "negated_relation_index": 1,
+    "negated_direction": "E",
+    "coordinates": {
+      "A": [
+        0,
+        0
+      ],
+      "B": [
+        0,
+        -1
+      ],
+      "C": [
+        -1,
+        -1
+      ],
+      "D": [
+        -2,
+        -2
+      ]
+    }
+  }
+]

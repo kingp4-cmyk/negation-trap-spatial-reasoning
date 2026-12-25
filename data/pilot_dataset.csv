@@ -1,0 +1,161 @@
+case_id,condition,language,variant,prompt,expected_direction,expected_answer,trap_direction
+pilot_001,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare doğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW
+pilot_001,tr_negation,tr,negation,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeybatısında değil, bir kare güneydoğusundadır.
+D noktası, C noktasının bir kare doğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SE,güneydoğu,NW
+pilot_001,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square southeast of point B.
+Point D is one square east of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW
+pilot_001,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square northwest of point B; it is one square southeast of point B.
+Point D is one square east of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SE,southeast,NW
+pilot_002,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare doğusundadır.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,W
+pilot_002,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare batısında değil, bir kare doğusundadır.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",E,doğu,W
+pilot_002,en_normal,en,normal,"Point B is one square southeast of point A.
+Point C is one square east of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,W
+pilot_002,en_negation,en,negation,"Point B is one square southeast of point A.
+Point C is not one square west of point B; it is one square east of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",E,east,W
+pilot_003,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare güneyindedir.
+D noktası, C noktasının bir kare doğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,N
+pilot_003,tr_negation,tr,negation,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeyinde değil, bir kare güneyindedir.
+D noktası, C noktasının bir kare doğusundadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",S,güney,N
+pilot_003,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square south of point B.
+Point D is one square east of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,N
+pilot_003,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square north of point B; it is one square south of point B.
+Point D is one square east of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",S,south,N
+pilot_004,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeyindedir.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NW,kuzeybatı,W
+pilot_004,tr_negation,tr,negation,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare güneyinde değil, bir kare kuzeyindedir.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NW,kuzeybatı,W
+pilot_004,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square north of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,W
+pilot_004,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square south of point B; it is one square north of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NW,northwest,W
+pilot_005,tr_normal,tr,normal,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,SW
+pilot_005,tr_negation,tr,negation,"B noktası, A noktasının bir kare doğusundadır.
+C noktası, B noktasının bir kare güneybatısında değil, bir kare kuzeydoğusundadır.
+D noktası, C noktasının bir kare batısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",NE,kuzeydoğu,SW
+pilot_005,en_normal,en,normal,"Point B is one square east of point A.
+Point C is one square northeast of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,SW
+pilot_005,en_negation,en,negation,"Point B is one square east of point A.
+Point C is not one square southwest of point B; it is one square northeast of point B.
+Point D is one square west of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",NE,northeast,SW
+pilot_006,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare kuzeyindedir.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,S
+pilot_006,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneydoğusundadır.
+C noktası, B noktasının bir kare güneyinde değil, bir kare kuzeyindedir.
+D noktası, C noktasının bir kare kuzeybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",N,kuzey,S
+pilot_006,en_normal,en,normal,"Point B is one square southeast of point A.
+Point C is one square north of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,S
+pilot_006,en_negation,en,negation,"Point B is one square southeast of point A.
+Point C is not one square south of point B; it is one square north of point B.
+Point D is one square northwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",N,north,S
+pilot_007,tr_normal,tr,normal,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare güneybatısındadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,N
+pilot_007,tr_negation,tr,negation,"B noktası, A noktasının bir kare batısındadır.
+C noktası, B noktasının bir kare kuzeydoğusunda değil, bir kare güneybatısındadır.
+D noktası, C noktasının bir kare kuzeyindedir.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",W,batı,N
+pilot_007,en_normal,en,normal,"Point B is one square west of point A.
+Point C is one square southwest of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,N
+pilot_007,en_negation,en,negation,"Point B is one square west of point A.
+Point C is not one square northeast of point B; it is one square southwest of point B.
+Point D is one square north of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",W,west,N
+pilot_008,tr_normal,tr,normal,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare batısındadır.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SW,güneybatı,S
+pilot_008,tr_negation,tr,negation,"B noktası, A noktasının bir kare güneyindedir.
+C noktası, B noktasının bir kare doğusunda değil, bir kare batısındadır.
+D noktası, C noktasının bir kare güneybatısındadır.
+D noktası, A noktasının hangi yönündedir?
+Yalnızca şu yönlerden birini yaz: kuzey, kuzeydoğu, doğu, güneydoğu, güney, güneybatı, batı, kuzeybatı.",SW,güneybatı,S
+pilot_008,en_normal,en,normal,"Point B is one square south of point A.
+Point C is one square west of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,S
+pilot_008,en_negation,en,negation,"Point B is one square south of point A.
+Point C is not one square east of point B; it is one square west of point B.
+Point D is one square southwest of point C.
+In which direction is point D from point A?
+Respond with exactly one of these directions: north, northeast, east, southeast, south, southwest, west, northwest.",SW,southwest,S

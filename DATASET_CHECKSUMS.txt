@@ -1,0 +1,6 @@
+# Candidate and pilot dataset SHA-256 checksums (seed 42).
+# Record final hashes again after pilot approval and freeze.
+981dc01530eece8f43b1c9f2f3869cbd0439ebace786707c0bcef25791e152f7  data/dataset.csv
+7dbbfde266165620f2bf3bde8c33478960b303491f83fa25c98906a2d4002e8d  data/full_cases.json
+85ea674c1ff451c2944df4ddd81bad87014f6a4c509da35b3c66ed10d022070c  data/pilot_cases.json
+0d2b9e22fa41eac58b91dc4196bb70e4a570d20026791d76c132b2bb2a1ca0c1  data/pilot_dataset.csv
