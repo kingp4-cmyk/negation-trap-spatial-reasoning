@@ -1,0 +1,5 @@
+﻿model_id,language,both_correct,correct_to_incorrect,incorrect_to_correct,both_incorrect,total_pairs,accuracy_change_pp
+Qwen/Qwen2.5-7B-Instruct,en,15,2,1,38,56,-1.79
+Qwen/Qwen2.5-7B-Instruct,tr,18,1,5,32,56,7.14
+Trendyol/Trendyol-LLM-7B-chat-v4.1.0,en,10,2,3,41,56,1.79
+Trendyol/Trendyol-LLM-7B-chat-v4.1.0,tr,9,0,5,42,56,8.93
